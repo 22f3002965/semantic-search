@@ -2,9 +2,11 @@ from flask import Flask, request, jsonify
 import json
 import time
 from search import SemanticSearch
+from flask_cors import CORS
 from reranker import rerank
 
 app = Flask(__name__)
+CORS(app)
 
 # Load documents
 with open("data/news.json") as f:
