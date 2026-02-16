@@ -1,0 +1,914 @@
+[
+  {
+    "id": 0,
+    "content": "Breaking news report about technology innovation. This article discusses recent developments in technology innovation, including expert opinions, statistics, and future outlook. The story highlights the impact of technology innovation on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_0.txt",
+      "category": "technology innovation"
+    }
+  },
+  {
+    "id": 1,
+    "content": "Breaking news report about international relations. This article discusses recent developments in international relations, including expert opinions, statistics, and future outlook. The story highlights the impact of international relations on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_1.txt",
+      "category": "international relations"
+    }
+  },
+  {
+    "id": 2,
+    "content": "Breaking news report about renewable energy. This article discusses recent developments in renewable energy, including expert opinions, statistics, and future outlook. The story highlights the impact of renewable energy on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_2.txt",
+      "category": "renewable energy"
+    }
+  },
+  {
+    "id": 3,
+    "content": "Breaking news report about global economy. This article discusses recent developments in global economy, including expert opinions, statistics, and future outlook. The story highlights the impact of global economy on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_3.txt",
+      "category": "global economy"
+    }
+  },
+  {
+    "id": 4,
+    "content": "Breaking news report about education policy. This article discusses recent developments in education policy, including expert opinions, statistics, and future outlook. The story highlights the impact of education policy on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_4.txt",
+      "category": "education policy"
+    }
+  },
+  {
+    "id": 5,
+    "content": "Breaking news report about space exploration. This article discusses recent developments in space exploration, including expert opinions, statistics, and future outlook. The story highlights the impact of space exploration on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_5.txt",
+      "category": "space exploration"
+    }
+  },
+  {
+    "id": 6,
+    "content": "Breaking news report about international relations. This article discusses recent developments in international relations, including expert opinions, statistics, and future outlook. The story highlights the impact of international relations on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_6.txt",
+      "category": "international relations"
+    }
+  },
+  {
+    "id": 7,
+    "content": "Breaking news report about renewable energy. This article discusses recent developments in renewable energy, including expert opinions, statistics, and future outlook. The story highlights the impact of renewable energy on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_7.txt",
+      "category": "renewable energy"
+    }
+  },
+  {
+    "id": 8,
+    "content": "Breaking news report about global economy. This article discusses recent developments in global economy, including expert opinions, statistics, and future outlook. The story highlights the impact of global economy on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_8.txt",
+      "category": "global economy"
+    }
+  },
+  {
+    "id": 9,
+    "content": "Breaking news report about inflation rates. This article discusses recent developments in inflation rates, including expert opinions, statistics, and future outlook. The story highlights the impact of inflation rates on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_9.txt",
+      "category": "inflation rates"
+    }
+  },
+  {
+    "id": 10,
+    "content": "Breaking news report about climate policies. This article discusses recent developments in climate policies, including expert opinions, statistics, and future outlook. The story highlights the impact of climate policies on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_10.txt",
+      "category": "climate policies"
+    }
+  },
+  {
+    "id": 11,
+    "content": "Breaking news report about international relations. This article discusses recent developments in international relations, including expert opinions, statistics, and future outlook. The story highlights the impact of international relations on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_11.txt",
+      "category": "international relations"
+    }
+  },
+  {
+    "id": 12,
+    "content": "Breaking news report about healthcare reform. This article discusses recent developments in healthcare reform, including expert opinions, statistics, and future outlook. The story highlights the impact of healthcare reform on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_12.txt",
+      "category": "healthcare reform"
+    }
+  },
+  {
+    "id": 13,
+    "content": "Breaking news report about healthcare reform. This article discusses recent developments in healthcare reform, including expert opinions, statistics, and future outlook. The story highlights the impact of healthcare reform on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_13.txt",
+      "category": "healthcare reform"
+    }
+  },
+  {
+    "id": 14,
+    "content": "Breaking news report about urban development. This article discusses recent developments in urban development, including expert opinions, statistics, and future outlook. The story highlights the impact of urban development on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_14.txt",
+      "category": "urban development"
+    }
+  },
+  {
+    "id": 15,
+    "content": "Breaking news report about inflation rates. This article discusses recent developments in inflation rates, including expert opinions, statistics, and future outlook. The story highlights the impact of inflation rates on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_15.txt",
+      "category": "inflation rates"
+    }
+  },
+  {
+    "id": 16,
+    "content": "Breaking news report about stock markets. This article discusses recent developments in stock markets, including expert opinions, statistics, and future outlook. The story highlights the impact of stock markets on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_16.txt",
+      "category": "stock markets"
+    }
+  },
+  {
+    "id": 17,
+    "content": "Breaking news report about space exploration. This article discusses recent developments in space exploration, including expert opinions, statistics, and future outlook. The story highlights the impact of space exploration on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_17.txt",
+      "category": "space exploration"
+    }
+  },
+  {
+    "id": 18,
+    "content": "Breaking news report about technology innovation. This article discusses recent developments in technology innovation, including expert opinions, statistics, and future outlook. The story highlights the impact of technology innovation on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_18.txt",
+      "category": "technology innovation"
+    }
+  },
+  {
+    "id": 19,
+    "content": "Breaking news report about startup ecosystem. This article discusses recent developments in startup ecosystem, including expert opinions, statistics, and future outlook. The story highlights the impact of startup ecosystem on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_19.txt",
+      "category": "startup ecosystem"
+    }
+  },
+  {
+    "id": 20,
+    "content": "Breaking news report about artificial intelligence. This article discusses recent developments in artificial intelligence, including expert opinions, statistics, and future outlook. The story highlights the impact of artificial intelligence on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_20.txt",
+      "category": "artificial intelligence"
+    }
+  },
+  {
+    "id": 21,
+    "content": "Breaking news report about climate change. This article discusses recent developments in climate change, including expert opinions, statistics, and future outlook. The story highlights the impact of climate change on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_21.txt",
+      "category": "climate change"
+    }
+  },
+  {
+    "id": 22,
+    "content": "Breaking news report about cybersecurity. This article discusses recent developments in cybersecurity, including expert opinions, statistics, and future outlook. The story highlights the impact of cybersecurity on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_22.txt",
+      "category": "cybersecurity"
+    }
+  },
+  {
+    "id": 23,
+    "content": "Breaking news report about artificial intelligence. This article discusses recent developments in artificial intelligence, including expert opinions, statistics, and future outlook. The story highlights the impact of artificial intelligence on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_23.txt",
+      "category": "artificial intelligence"
+    }
+  },
+  {
+    "id": 24,
+    "content": "Breaking news report about public transportation. This article discusses recent developments in public transportation, including expert opinions, statistics, and future outlook. The story highlights the impact of public transportation on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_24.txt",
+      "category": "public transportation"
+    }
+  },
+  {
+    "id": 25,
+    "content": "Breaking news report about cybersecurity. This article discusses recent developments in cybersecurity, including expert opinions, statistics, and future outlook. The story highlights the impact of cybersecurity on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_25.txt",
+      "category": "cybersecurity"
+    }
+  },
+  {
+    "id": 26,
+    "content": "Breaking news report about climate change. This article discusses recent developments in climate change, including expert opinions, statistics, and future outlook. The story highlights the impact of climate change on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_26.txt",
+      "category": "climate change"
+    }
+  },
+  {
+    "id": 27,
+    "content": "Breaking news report about stock markets. This article discusses recent developments in stock markets, including expert opinions, statistics, and future outlook. The story highlights the impact of stock markets on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_27.txt",
+      "category": "stock markets"
+    }
+  },
+  {
+    "id": 28,
+    "content": "Breaking news report about artificial intelligence. This article discusses recent developments in artificial intelligence, including expert opinions, statistics, and future outlook. The story highlights the impact of artificial intelligence on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_28.txt",
+      "category": "artificial intelligence"
+    }
+  },
+  {
+    "id": 29,
+    "content": "Breaking news report about stock markets. This article discusses recent developments in stock markets, including expert opinions, statistics, and future outlook. The story highlights the impact of stock markets on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_29.txt",
+      "category": "stock markets"
+    }
+  },
+  {
+    "id": 30,
+    "content": "Breaking news report about healthcare reform. This article discusses recent developments in healthcare reform, including expert opinions, statistics, and future outlook. The story highlights the impact of healthcare reform on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_30.txt",
+      "category": "healthcare reform"
+    }
+  },
+  {
+    "id": 31,
+    "content": "Breaking news report about technology innovation. This article discusses recent developments in technology innovation, including expert opinions, statistics, and future outlook. The story highlights the impact of technology innovation on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_31.txt",
+      "category": "technology innovation"
+    }
+  },
+  {
+    "id": 32,
+    "content": "Breaking news report about inflation rates. This article discusses recent developments in inflation rates, including expert opinions, statistics, and future outlook. The story highlights the impact of inflation rates on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_32.txt",
+      "category": "inflation rates"
+    }
+  },
+  {
+    "id": 33,
+    "content": "Breaking news report about climate change. This article discusses recent developments in climate change, including expert opinions, statistics, and future outlook. The story highlights the impact of climate change on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_33.txt",
+      "category": "climate change"
+    }
+  },
+  {
+    "id": 34,
+    "content": "Breaking news report about inflation rates. This article discusses recent developments in inflation rates, including expert opinions, statistics, and future outlook. The story highlights the impact of inflation rates on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_34.txt",
+      "category": "inflation rates"
+    }
+  },
+  {
+    "id": 35,
+    "content": "Breaking news report about climate policies. This article discusses recent developments in climate policies, including expert opinions, statistics, and future outlook. The story highlights the impact of climate policies on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_35.txt",
+      "category": "climate policies"
+    }
+  },
+  {
+    "id": 36,
+    "content": "Breaking news report about education policy. This article discusses recent developments in education policy, including expert opinions, statistics, and future outlook. The story highlights the impact of education policy on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_36.txt",
+      "category": "education policy"
+    }
+  },
+  {
+    "id": 37,
+    "content": "Breaking news report about public transportation. This article discusses recent developments in public transportation, including expert opinions, statistics, and future outlook. The story highlights the impact of public transportation on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_37.txt",
+      "category": "public transportation"
+    }
+  },
+  {
+    "id": 38,
+    "content": "Breaking news report about climate policies. This article discusses recent developments in climate policies, including expert opinions, statistics, and future outlook. The story highlights the impact of climate policies on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_38.txt",
+      "category": "climate policies"
+    }
+  },
+  {
+    "id": 39,
+    "content": "Breaking news report about public transportation. This article discusses recent developments in public transportation, including expert opinions, statistics, and future outlook. The story highlights the impact of public transportation on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_39.txt",
+      "category": "public transportation"
+    }
+  },
+  {
+    "id": 40,
+    "content": "Breaking news report about artificial intelligence. This article discusses recent developments in artificial intelligence, including expert opinions, statistics, and future outlook. The story highlights the impact of artificial intelligence on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_40.txt",
+      "category": "artificial intelligence"
+    }
+  },
+  {
+    "id": 41,
+    "content": "Breaking news report about natural disasters. This article discusses recent developments in natural disasters, including expert opinions, statistics, and future outlook. The story highlights the impact of natural disasters on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_41.txt",
+      "category": "natural disasters"
+    }
+  },
+  {
+    "id": 42,
+    "content": "Breaking news report about blockchain adoption. This article discusses recent developments in blockchain adoption, including expert opinions, statistics, and future outlook. The story highlights the impact of blockchain adoption on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_42.txt",
+      "category": "blockchain adoption"
+    }
+  },
+  {
+    "id": 43,
+    "content": "Breaking news report about cybersecurity. This article discusses recent developments in cybersecurity, including expert opinions, statistics, and future outlook. The story highlights the impact of cybersecurity on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_43.txt",
+      "category": "cybersecurity"
+    }
+  },
+  {
+    "id": 44,
+    "content": "Breaking news report about education policy. This article discusses recent developments in education policy, including expert opinions, statistics, and future outlook. The story highlights the impact of education policy on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_44.txt",
+      "category": "education policy"
+    }
+  },
+  {
+    "id": 45,
+    "content": "Breaking news report about digital privacy. This article discusses recent developments in digital privacy, including expert opinions, statistics, and future outlook. The story highlights the impact of digital privacy on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_45.txt",
+      "category": "digital privacy"
+    }
+  },
+  {
+    "id": 46,
+    "content": "Breaking news report about cybersecurity. This article discusses recent developments in cybersecurity, including expert opinions, statistics, and future outlook. The story highlights the impact of cybersecurity on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_46.txt",
+      "category": "cybersecurity"
+    }
+  },
+  {
+    "id": 47,
+    "content": "Breaking news report about international relations. This article discusses recent developments in international relations, including expert opinions, statistics, and future outlook. The story highlights the impact of international relations on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_47.txt",
+      "category": "international relations"
+    }
+  },
+  {
+    "id": 48,
+    "content": "Breaking news report about blockchain adoption. This article discusses recent developments in blockchain adoption, including expert opinions, statistics, and future outlook. The story highlights the impact of blockchain adoption on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_48.txt",
+      "category": "blockchain adoption"
+    }
+  },
+  {
+    "id": 49,
+    "content": "Breaking news report about global economy. This article discusses recent developments in global economy, including expert opinions, statistics, and future outlook. The story highlights the impact of global economy on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_49.txt",
+      "category": "global economy"
+    }
+  },
+  {
+    "id": 50,
+    "content": "Breaking news report about space exploration. This article discusses recent developments in space exploration, including expert opinions, statistics, and future outlook. The story highlights the impact of space exploration on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_50.txt",
+      "category": "space exploration"
+    }
+  },
+  {
+    "id": 51,
+    "content": "Breaking news report about international relations. This article discusses recent developments in international relations, including expert opinions, statistics, and future outlook. The story highlights the impact of international relations on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_51.txt",
+      "category": "international relations"
+    }
+  },
+  {
+    "id": 52,
+    "content": "Breaking news report about sports championships. This article discusses recent developments in sports championships, including expert opinions, statistics, and future outlook. The story highlights the impact of sports championships on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_52.txt",
+      "category": "sports championships"
+    }
+  },
+  {
+    "id": 53,
+    "content": "Breaking news report about sports championships. This article discusses recent developments in sports championships, including expert opinions, statistics, and future outlook. The story highlights the impact of sports championships on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_53.txt",
+      "category": "sports championships"
+    }
+  },
+  {
+    "id": 54,
+    "content": "Breaking news report about artificial intelligence. This article discusses recent developments in artificial intelligence, including expert opinions, statistics, and future outlook. The story highlights the impact of artificial intelligence on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_54.txt",
+      "category": "artificial intelligence"
+    }
+  },
+  {
+    "id": 55,
+    "content": "Breaking news report about blockchain adoption. This article discusses recent developments in blockchain adoption, including expert opinions, statistics, and future outlook. The story highlights the impact of blockchain adoption on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_55.txt",
+      "category": "blockchain adoption"
+    }
+  },
+  {
+    "id": 56,
+    "content": "Breaking news report about healthcare reform. This article discusses recent developments in healthcare reform, including expert opinions, statistics, and future outlook. The story highlights the impact of healthcare reform on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_56.txt",
+      "category": "healthcare reform"
+    }
+  },
+  {
+    "id": 57,
+    "content": "Breaking news report about natural disasters. This article discusses recent developments in natural disasters, including expert opinions, statistics, and future outlook. The story highlights the impact of natural disasters on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_57.txt",
+      "category": "natural disasters"
+    }
+  },
+  {
+    "id": 58,
+    "content": "Breaking news report about space exploration. This article discusses recent developments in space exploration, including expert opinions, statistics, and future outlook. The story highlights the impact of space exploration on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_58.txt",
+      "category": "space exploration"
+    }
+  },
+  {
+    "id": 59,
+    "content": "Breaking news report about digital privacy. This article discusses recent developments in digital privacy, including expert opinions, statistics, and future outlook. The story highlights the impact of digital privacy on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_59.txt",
+      "category": "digital privacy"
+    }
+  },
+  {
+    "id": 60,
+    "content": "Breaking news report about natural disasters. This article discusses recent developments in natural disasters, including expert opinions, statistics, and future outlook. The story highlights the impact of natural disasters on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_60.txt",
+      "category": "natural disasters"
+    }
+  },
+  {
+    "id": 61,
+    "content": "Breaking news report about cybersecurity. This article discusses recent developments in cybersecurity, including expert opinions, statistics, and future outlook. The story highlights the impact of cybersecurity on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_61.txt",
+      "category": "cybersecurity"
+    }
+  },
+  {
+    "id": 62,
+    "content": "Breaking news report about education policy. This article discusses recent developments in education policy, including expert opinions, statistics, and future outlook. The story highlights the impact of education policy on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_62.txt",
+      "category": "education policy"
+    }
+  },
+  {
+    "id": 63,
+    "content": "Breaking news report about sports championships. This article discusses recent developments in sports championships, including expert opinions, statistics, and future outlook. The story highlights the impact of sports championships on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_63.txt",
+      "category": "sports championships"
+    }
+  },
+  {
+    "id": 64,
+    "content": "Breaking news report about education policy. This article discusses recent developments in education policy, including expert opinions, statistics, and future outlook. The story highlights the impact of education policy on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_64.txt",
+      "category": "education policy"
+    }
+  },
+  {
+    "id": 65,
+    "content": "Breaking news report about startup ecosystem. This article discusses recent developments in startup ecosystem, including expert opinions, statistics, and future outlook. The story highlights the impact of startup ecosystem on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_65.txt",
+      "category": "startup ecosystem"
+    }
+  },
+  {
+    "id": 66,
+    "content": "Breaking news report about stock markets. This article discusses recent developments in stock markets, including expert opinions, statistics, and future outlook. The story highlights the impact of stock markets on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_66.txt",
+      "category": "stock markets"
+    }
+  },
+  {
+    "id": 67,
+    "content": "Breaking news report about space exploration. This article discusses recent developments in space exploration, including expert opinions, statistics, and future outlook. The story highlights the impact of space exploration on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_67.txt",
+      "category": "space exploration"
+    }
+  },
+  {
+    "id": 68,
+    "content": "Breaking news report about digital privacy. This article discusses recent developments in digital privacy, including expert opinions, statistics, and future outlook. The story highlights the impact of digital privacy on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_68.txt",
+      "category": "digital privacy"
+    }
+  },
+  {
+    "id": 69,
+    "content": "Breaking news report about inflation rates. This article discusses recent developments in inflation rates, including expert opinions, statistics, and future outlook. The story highlights the impact of inflation rates on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_69.txt",
+      "category": "inflation rates"
+    }
+  },
+  {
+    "id": 70,
+    "content": "Breaking news report about startup ecosystem. This article discusses recent developments in startup ecosystem, including expert opinions, statistics, and future outlook. The story highlights the impact of startup ecosystem on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_70.txt",
+      "category": "startup ecosystem"
+    }
+  },
+  {
+    "id": 71,
+    "content": "Breaking news report about international relations. This article discusses recent developments in international relations, including expert opinions, statistics, and future outlook. The story highlights the impact of international relations on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_71.txt",
+      "category": "international relations"
+    }
+  },
+  {
+    "id": 72,
+    "content": "Breaking news report about international relations. This article discusses recent developments in international relations, including expert opinions, statistics, and future outlook. The story highlights the impact of international relations on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_72.txt",
+      "category": "international relations"
+    }
+  },
+  {
+    "id": 73,
+    "content": "Breaking news report about blockchain adoption. This article discusses recent developments in blockchain adoption, including expert opinions, statistics, and future outlook. The story highlights the impact of blockchain adoption on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_73.txt",
+      "category": "blockchain adoption"
+    }
+  },
+  {
+    "id": 74,
+    "content": "Breaking news report about technology innovation. This article discusses recent developments in technology innovation, including expert opinions, statistics, and future outlook. The story highlights the impact of technology innovation on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_74.txt",
+      "category": "technology innovation"
+    }
+  },
+  {
+    "id": 75,
+    "content": "Breaking news report about natural disasters. This article discusses recent developments in natural disasters, including expert opinions, statistics, and future outlook. The story highlights the impact of natural disasters on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_75.txt",
+      "category": "natural disasters"
+    }
+  },
+  {
+    "id": 76,
+    "content": "Breaking news report about climate change. This article discusses recent developments in climate change, including expert opinions, statistics, and future outlook. The story highlights the impact of climate change on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_76.txt",
+      "category": "climate change"
+    }
+  },
+  {
+    "id": 77,
+    "content": "Breaking news report about stock markets. This article discusses recent developments in stock markets, including expert opinions, statistics, and future outlook. The story highlights the impact of stock markets on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_77.txt",
+      "category": "stock markets"
+    }
+  },
+  {
+    "id": 78,
+    "content": "Breaking news report about technology innovation. This article discusses recent developments in technology innovation, including expert opinions, statistics, and future outlook. The story highlights the impact of technology innovation on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_78.txt",
+      "category": "technology innovation"
+    }
+  },
+  {
+    "id": 79,
+    "content": "Breaking news report about sports championships. This article discusses recent developments in sports championships, including expert opinions, statistics, and future outlook. The story highlights the impact of sports championships on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_79.txt",
+      "category": "sports championships"
+    }
+  },
+  {
+    "id": 80,
+    "content": "Breaking news report about space exploration. This article discusses recent developments in space exploration, including expert opinions, statistics, and future outlook. The story highlights the impact of space exploration on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_80.txt",
+      "category": "space exploration"
+    }
+  },
+  {
+    "id": 81,
+    "content": "Breaking news report about blockchain adoption. This article discusses recent developments in blockchain adoption, including expert opinions, statistics, and future outlook. The story highlights the impact of blockchain adoption on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_81.txt",
+      "category": "blockchain adoption"
+    }
+  },
+  {
+    "id": 82,
+    "content": "Breaking news report about artificial intelligence. This article discusses recent developments in artificial intelligence, including expert opinions, statistics, and future outlook. The story highlights the impact of artificial intelligence on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_82.txt",
+      "category": "artificial intelligence"
+    }
+  },
+  {
+    "id": 83,
+    "content": "Breaking news report about artificial intelligence. This article discusses recent developments in artificial intelligence, including expert opinions, statistics, and future outlook. The story highlights the impact of artificial intelligence on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_83.txt",
+      "category": "artificial intelligence"
+    }
+  },
+  {
+    "id": 84,
+    "content": "Breaking news report about digital privacy. This article discusses recent developments in digital privacy, including expert opinions, statistics, and future outlook. The story highlights the impact of digital privacy on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_84.txt",
+      "category": "digital privacy"
+    }
+  },
+  {
+    "id": 85,
+    "content": "Breaking news report about urban development. This article discusses recent developments in urban development, including expert opinions, statistics, and future outlook. The story highlights the impact of urban development on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_85.txt",
+      "category": "urban development"
+    }
+  },
+  {
+    "id": 86,
+    "content": "Breaking news report about technology innovation. This article discusses recent developments in technology innovation, including expert opinions, statistics, and future outlook. The story highlights the impact of technology innovation on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_86.txt",
+      "category": "technology innovation"
+    }
+  },
+  {
+    "id": 87,
+    "content": "Breaking news report about renewable energy. This article discusses recent developments in renewable energy, including expert opinions, statistics, and future outlook. The story highlights the impact of renewable energy on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_87.txt",
+      "category": "renewable energy"
+    }
+  },
+  {
+    "id": 88,
+    "content": "Breaking news report about technology innovation. This article discusses recent developments in technology innovation, including expert opinions, statistics, and future outlook. The story highlights the impact of technology innovation on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_88.txt",
+      "category": "technology innovation"
+    }
+  },
+  {
+    "id": 89,
+    "content": "Breaking news report about stock markets. This article discusses recent developments in stock markets, including expert opinions, statistics, and future outlook. The story highlights the impact of stock markets on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_89.txt",
+      "category": "stock markets"
+    }
+  },
+  {
+    "id": 90,
+    "content": "Breaking news report about space exploration. This article discusses recent developments in space exploration, including expert opinions, statistics, and future outlook. The story highlights the impact of space exploration on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_90.txt",
+      "category": "space exploration"
+    }
+  },
+  {
+    "id": 91,
+    "content": "Breaking news report about renewable energy. This article discusses recent developments in renewable energy, including expert opinions, statistics, and future outlook. The story highlights the impact of renewable energy on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_91.txt",
+      "category": "renewable energy"
+    }
+  },
+  {
+    "id": 92,
+    "content": "Breaking news report about education policy. This article discusses recent developments in education policy, including expert opinions, statistics, and future outlook. The story highlights the impact of education policy on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_92.txt",
+      "category": "education policy"
+    }
+  },
+  {
+    "id": 93,
+    "content": "Breaking news report about space exploration. This article discusses recent developments in space exploration, including expert opinions, statistics, and future outlook. The story highlights the impact of space exploration on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_93.txt",
+      "category": "space exploration"
+    }
+  },
+  {
+    "id": 94,
+    "content": "Breaking news report about education policy. This article discusses recent developments in education policy, including expert opinions, statistics, and future outlook. The story highlights the impact of education policy on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_94.txt",
+      "category": "education policy"
+    }
+  },
+  {
+    "id": 95,
+    "content": "Breaking news report about global economy. This article discusses recent developments in global economy, including expert opinions, statistics, and future outlook. The story highlights the impact of global economy on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_95.txt",
+      "category": "global economy"
+    }
+  },
+  {
+    "id": 96,
+    "content": "Breaking news report about digital privacy. This article discusses recent developments in digital privacy, including expert opinions, statistics, and future outlook. The story highlights the impact of digital privacy on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_96.txt",
+      "category": "digital privacy"
+    }
+  },
+  {
+    "id": 97,
+    "content": "Breaking news report about climate change. This article discusses recent developments in climate change, including expert opinions, statistics, and future outlook. The story highlights the impact of climate change on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_97.txt",
+      "category": "climate change"
+    }
+  },
+  {
+    "id": 98,
+    "content": "Breaking news report about startup ecosystem. This article discusses recent developments in startup ecosystem, including expert opinions, statistics, and future outlook. The story highlights the impact of startup ecosystem on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_98.txt",
+      "category": "startup ecosystem"
+    }
+  },
+  {
+    "id": 99,
+    "content": "Breaking news report about digital privacy. This article discusses recent developments in digital privacy, including expert opinions, statistics, and future outlook. The story highlights the impact of digital privacy on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_99.txt",
+      "category": "digital privacy"
+    }
+  },
+  {
+    "id": 100,
+    "content": "Breaking news report about artificial intelligence. This article discusses recent developments in artificial intelligence, including expert opinions, statistics, and future outlook. The story highlights the impact of artificial intelligence on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_100.txt",
+      "category": "artificial intelligence"
+    }
+  },
+  {
+    "id": 101,
+    "content": "Breaking news report about digital privacy. This article discusses recent developments in digital privacy, including expert opinions, statistics, and future outlook. The story highlights the impact of digital privacy on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_101.txt",
+      "category": "digital privacy"
+    }
+  },
+  {
+    "id": 102,
+    "content": "Breaking news report about blockchain adoption. This article discusses recent developments in blockchain adoption, including expert opinions, statistics, and future outlook. The story highlights the impact of blockchain adoption on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_102.txt",
+      "category": "blockchain adoption"
+    }
+  },
+  {
+    "id": 103,
+    "content": "Breaking news report about urban development. This article discusses recent developments in urban development, including expert opinions, statistics, and future outlook. The story highlights the impact of urban development on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_103.txt",
+      "category": "urban development"
+    }
+  },
+  {
+    "id": 104,
+    "content": "Breaking news report about natural disasters. This article discusses recent developments in natural disasters, including expert opinions, statistics, and future outlook. The story highlights the impact of natural disasters on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_104.txt",
+      "category": "natural disasters"
+    }
+  },
+  {
+    "id": 105,
+    "content": "Breaking news report about blockchain adoption. This article discusses recent developments in blockchain adoption, including expert opinions, statistics, and future outlook. The story highlights the impact of blockchain adoption on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_105.txt",
+      "category": "blockchain adoption"
+    }
+  },
+  {
+    "id": 106,
+    "content": "Breaking news report about digital privacy. This article discusses recent developments in digital privacy, including expert opinions, statistics, and future outlook. The story highlights the impact of digital privacy on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_106.txt",
+      "category": "digital privacy"
+    }
+  },
+  {
+    "id": 107,
+    "content": "Breaking news report about sports championships. This article discusses recent developments in sports championships, including expert opinions, statistics, and future outlook. The story highlights the impact of sports championships on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_107.txt",
+      "category": "sports championships"
+    }
+  },
+  {
+    "id": 108,
+    "content": "Breaking news report about international relations. This article discusses recent developments in international relations, including expert opinions, statistics, and future outlook. The story highlights the impact of international relations on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_108.txt",
+      "category": "international relations"
+    }
+  },
+  {
+    "id": 109,
+    "content": "Breaking news report about startup ecosystem. This article discusses recent developments in startup ecosystem, including expert opinions, statistics, and future outlook. The story highlights the impact of startup ecosystem on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_109.txt",
+      "category": "startup ecosystem"
+    }
+  },
+  {
+    "id": 110,
+    "content": "Breaking news report about global economy. This article discusses recent developments in global economy, including expert opinions, statistics, and future outlook. The story highlights the impact of global economy on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_110.txt",
+      "category": "global economy"
+    }
+  },
+  {
+    "id": 111,
+    "content": "Breaking news report about renewable energy. This article discusses recent developments in renewable energy, including expert opinions, statistics, and future outlook. The story highlights the impact of renewable energy on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_111.txt",
+      "category": "renewable energy"
+    }
+  },
+  {
+    "id": 112,
+    "content": "Breaking news report about artificial intelligence. This article discusses recent developments in artificial intelligence, including expert opinions, statistics, and future outlook. The story highlights the impact of artificial intelligence on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_112.txt",
+      "category": "artificial intelligence"
+    }
+  },
+  {
+    "id": 113,
+    "content": "Breaking news report about sports championships. This article discusses recent developments in sports championships, including expert opinions, statistics, and future outlook. The story highlights the impact of sports championships on society, economy, and global affairs.",
+    "metadata": {
+      "source": "news_article_113.txt",
+      "category": "sports championships"
+    }
+  }
+]
